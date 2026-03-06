@@ -9,8 +9,8 @@ from PIL import Image
 from deskew_pdf.projection import deskew, deskew_with_min_area_rect
 
 # 测试文件目录
-TEST_FILE_DIR = Path(__file__).parent / "file"
-DESKEW_OUTPUT_DIR = TEST_FILE_DIR / "deskew"
+TEST_FILE_DIR = Path(__file__).parent / "fixtures"
+DESKEW_OUTPUT_DIR = Path(__file__).parent / "output"
 
 
 def load_test_image(filename: str) -> np.ndarray:

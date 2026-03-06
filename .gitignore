@@ -132,9 +132,8 @@ dmypy.json
 # macOS
 .DS_Store
 
-# Project specific
+# Project specific - Test artifacts
+tests/output/
+tests/file/deskew/
 *.pdf
 !tests/fixtures/*.pdf
-
-
-**/deskew/**.png
