@@ -24,9 +24,9 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
-    # Add your project dependencies here, e.g.:
-    # "numpy",
-    # "Pillow",
+    "numpy>=1.21.0",
+    "opencv-python>=4.5.0",
+    "Pillow>=8.0.0",
 ]
 
 [project.optional-dependencies]
@@ -44,7 +44,7 @@ Documentation = "https://github.com/yourusername/deskew-pdf#readme"
 Issues = "https://github.com/yourusername/deskew-pdf/issues"
 
 [project.scripts]
-# deskew-pdf = "deskew_pdf.cli:main"
+deskew-pdf = "deskew_pdf.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/deskew_pdf"]

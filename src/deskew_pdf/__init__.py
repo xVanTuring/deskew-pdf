@@ -2,7 +2,6 @@
 
 __version__ = "0.1.0"
 
+from deskew_pdf.projection import deskew, deskew_with_min_area_rect
 
-def hello():
-    """Say hello."""
-    return "Hello from deskew-pdf!"
+__all__ = ["deskew", "deskew_with_min_area_rect"]

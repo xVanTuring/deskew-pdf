@@ -135,3 +135,6 @@ dmypy.json
 # Project specific
 *.pdf
 !tests/fixtures/*.pdf
+
+
+**/deskew/**.png
